@@ -1,0 +1,34 @@
+/**
+ * @file : demo.c
+ * @brief : To display a floation point number with a several different precision.
+ * @author : Abhijeet Raghuvanshi (raghuvanshiabhijeet6@gmail.com)
+ * @Copyright : -
+ * @date : 16 June 2026 (Tuesday) - 09:32 PM
+*/
+
+// Headers
+#include <stdio.h>
+
+// Entry point function
+int main(void)
+{
+	// Code
+
+	// Local variable definition
+	float x = 123.456f;
+
+	// Displaying output
+	printf("(%7f) (%7.3f) (%7.1f)\n\n", x, x, x);
+	printf("(%12e) (%12.5e) (%12.3e)\n\n", x, x, x);
+
+	/*
+		OUTPUT DISPLAY :
+
+		(123.456001) (123.456) (  123.5)
+
+	    (1.234560e+02) ( 1.23456e+02) (   1.235e+02)
+	*/
+
+	// return success
+	return(0);
+}
