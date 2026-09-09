@@ -30,3 +30,17 @@ int main(void)
 	// Return success
 	return(0);
 }
+
+
+
+/*****************************************************\
+ 
+Output Display :
+ 
+
+Enter two floating point values : 20.8 20.8
+
+20.80 is equal to 20.80
+
+ ------------- Complete ---------------
+ \**********************************************/
