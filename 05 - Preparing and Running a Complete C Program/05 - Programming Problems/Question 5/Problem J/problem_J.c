@@ -70,3 +70,21 @@ void 	reverseChar(char text[1024])
 		le++;
 	}
 }
+
+
+
+/*****************************************************\
+ 
+Output Display :
+ 
+Enter a Sentence : Hello WORLD! I am Learning C Programming @ 123.
+
+Before reversing :
+Hello WORLD! I am Learning C Programming @ 123.
+
+
+After reversing :
+hELLO world! i AM lEARNING c pROGRAMMING @ 123.
+
+
+ \**********************************************/
